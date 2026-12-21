@@ -22,4 +22,4 @@ http:
 settings:
   encodeUrl: true
   followRedirects: true
-docs: 'Adds one of the viewer''s own vacations: in every server (`"everywhere": true`, also ones joined later) or in `discord_guild_ids`. Dates `YYYY-MM-DD`, both included, at most 90 days, starting at most a year ahead. `note` optional, up to 80 characters, one line; only the admins of those servers see it. 201 with it; 409 with `overlaps` (the one it shares a day and a server with) or `max`. Requires `Content-Type: application/json`.'
+docs: 'Adds one of the viewer''s own vacations: in every server (`"everywhere": true`, also ones joined later) or in `discord_guild_ids`. Dates `YYYY-MM-DD`, both included, at most 90 days, starting at most a year ahead. `note` optional, up to 80 characters, one line; only the admins of those servers see it. 201 with it; 409 with `overlaps` (the one it shares a day and a server with), `max`, or `kept` (100: the most kept at once, ended and removed-after-starting ones included). Requires `Content-Type: application/json`.'

@@ -1,0 +1,12 @@
+info:
+  name: Start a full member list
+  type: http
+  seq: 10
+http:
+  method: POST
+  url: '{{apiUrl}}/v1/guilds/{{guildId}}/member-syncs'
+  auth: inherit
+settings:
+  encodeUrl: true
+  followRedirects: true
+docs: 'Starts a full list of the server''s members, which the bot sends on (re)connecting with «Sync members (bulk)», a page at a time. 201 `{"started_at": "…"}`: the API''s clock, to give back to «Finish a full member list». 404 if the guild is unknown or inactive.'
