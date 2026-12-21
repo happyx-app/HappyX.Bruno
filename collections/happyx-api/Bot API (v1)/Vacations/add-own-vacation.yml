@@ -22,4 +22,4 @@ http:
 settings:
   encodeUrl: true
   followRedirects: true
-docs: '`/happyx vacation`: adds one of the user''s own, same rules as the web. 201 with it; 409 with `overlaps` or `max`.'
+docs: '`/happyx vacation`: adds one of the user''s own, same rules as the web. 201 with it; 409 with `overlaps`, `max` or `kept`.'

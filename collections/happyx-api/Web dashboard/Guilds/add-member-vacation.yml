@@ -20,4 +20,4 @@ http:
 settings:
   encodeUrl: true
   followRedirects: true
-docs: 'Adds a vacation for the member in this server only; the bot tells them by DM. Up to 10 set for them here; 409 with `overlaps` if it shares a day with another set for them here. 201. Needs manage and `Content-Type: application/json`.'
+docs: 'Adds a vacation for the member in this server only; the bot tells them by DM. Up to 10 set for them here; 409 with `overlaps` if it shares a day with another set for them here, or `kept` when 100 set for them here are kept. 201. Needs manage and `Content-Type: application/json`.'
